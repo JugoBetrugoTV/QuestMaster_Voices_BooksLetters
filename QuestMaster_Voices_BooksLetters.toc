@@ -3,6 +3,7 @@
 ## Notes: Books, letters, notes and plaques read aloud by QuestMaster as you open them (Settings > Voice > Books and letters).
 ## Notes-deDE: Bücher, Briefe, Notizen und Tafeln, von QuestMaster vorgelesen, wenn du sie öffnest (Einstellungen > Stimmen > Bücher und Briefe).
 ## Version: 1.0.1
+## X-Wago-ID: nKWwxWKE
 ## Author: NEXUS.GG
 ## LoadOnDemand: 1
 ## Dependencies: QuestMaster
